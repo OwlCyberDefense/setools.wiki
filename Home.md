@@ -4,4 +4,4 @@ This is SETools reimplemented in Python.  The current development state is **alp
 
 If you'd like to contribute, please send a pull request (preferred) or send patches to the SELinux mail list.
 
-For SETools v3, please see https://github.com/TresysTechnology/setools3/wiki.
+For the current stable version, SETools v3, please see https://github.com/TresysTechnology/setools3/wiki.
