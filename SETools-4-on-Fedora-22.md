@@ -19,7 +19,7 @@ At this point you should be able to run the unit tests, which will also compile 
 
     $ python setup.py test
 
-You'll get these errors due to bugs in libsepol-2.3:
+You'll get these errors due to a bug in libsepol-2.3:
 
     ======================================================================
     FAIL: test_009_lookup_cat_not_assoc (tests.policyrep.mls.LevelTest)
@@ -49,7 +49,7 @@ You'll get these errors due to bugs in libsepol-2.3:
     AssertionError: InvalidRange not raised
     
     ----------------------------------------------------------------------
-These errors would only be hit if an invalid level or range is entered by the user and only if a category was not associated to a level; libsepol may not correctly detect they are invalid.  Reference Policy associates all categories to all levels (Fedora's policy is based on Reference Policy), so these errors should never be hit except on custom policies.
+These errors would only be hit if an invalid level or range is entered by the user and only if a category was not associated to a level.  Reference Policy associates all categories to all levels (Fedora's policy is based on Reference Policy), so these errors should never be hit except on heavily customized policies.
 
 You should be able to use the command line tools locally now.  If you installed python-qt5, the GUI tools should also be usable.
 
