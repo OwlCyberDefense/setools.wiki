@@ -49,7 +49,7 @@ You'll get these errors due to a bug in libsepol-2.3:
     AssertionError: InvalidRange not raised
     
     ----------------------------------------------------------------------
-These errors would only be hit if an invalid level or range is entered by the user and only if a category was not associated to a level.  Reference Policy associates all categories to all levels (Fedora's policy is based on Reference Policy), so these errors should never be hit except on heavily customized policies.
+These errors would only be hit if an invalid level or range is entered by the user and only if it is invalid because a category was not associated to a level.  Reference Policy associates all categories to all levels (Fedora's policy is based on Reference Policy), so these errors should never be hit except on heavily customized policies.
 
 You should be able to use the command line tools locally now.  If you installed python-qt5, the GUI tools should also be usable.
 
