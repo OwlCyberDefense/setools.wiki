@@ -14,7 +14,7 @@ To use SETools4 locally on Fedora 23, you'll need to install the following packa
 
 Fedora 23 has Python 2.7 and 3.4; change SETools to explicitly use Python 3:
 
-    $ patch -p1 < patches/excplicit-python3.diff
+    $ patch -p1 < patches/explicit-python3.diff
 
 At this point you should be able to run the unit tests, which will also compile the C portion of SETools:
 
