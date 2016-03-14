@@ -15,14 +15,7 @@ you can apply the patch simply:
 
        $ patch -p1 < patches/use-libsepol-2.3.diff
 
-or just modify the struct class_perm_node in   /usr/local/sepol/policydb/policydb.h:
-```c
-typedef struct class_perm_node {
-    uint32_t tclass;   //orign: uint32_t class;
-    uint32_t data;        /* permissions or new type */
-    struct class_perm_node *next;
-} class_perm_node_t;
-```   
+
 
 
 # build and install
