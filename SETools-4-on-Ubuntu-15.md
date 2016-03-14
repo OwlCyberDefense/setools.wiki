@@ -9,12 +9,13 @@ This doc describes how to install setools 4 on ubuntu 15.10 with python2.7.
 
 # apply patch for using libsepol-2.3.
 you can apply the patch simply:
-   use-libsepol-2.3.diff
+
+       $ patch -p1 < patches/use-libsepol-2.3.diff
 
 or just modify the struct class_perm_node in  policydb.h
 ```c
 typedef struct class_perm_node {
-    uint32_t tclass;   //orign is: uint32_t class;
+    uint32_t tclass;   //orign: uint32_t class;
     uint32_t data;        /* permissions or new type */
     struct class_perm_node *next;
 } class_perm_node_t;
