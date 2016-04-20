@@ -56,7 +56,7 @@ SETools 4:
 $ sediff old-policy.30 new-policy.30
 ```
 
-### apol
+## Graphical Differences
 `apol` was completely redesigned with the Qt graphics toolkit.  The changes from SETools 3 are too
 numerous to list here.  The highlights are:
 * The organization is simplified into a single top-level tab bar, with single menu of analysis options to choose.
