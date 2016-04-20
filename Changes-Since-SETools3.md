@@ -25,7 +25,7 @@ for debugging information.
 `seinfo`'s previous command line options remain the same, though there are more options due to new
 SETools features.  A space is now supported between the switch and their optional arguments:
 ```
-seinfo -a type_t
+seinfo -t type_t
 ```
 However, the optional arguments are chosen over specifying a policy. e.g.
 
