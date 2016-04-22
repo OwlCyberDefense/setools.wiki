@@ -57,7 +57,7 @@ $ sediff old-policy.30 new-policy.30
 ```
 
 Additionally, the `-q` option has been removed.  Now `sediff` will now always behave like the
-old `-q` flag, only printing headers if there is a difference or if the component is specifically
+old `-q` flag, only printing headers if there is a difference or if the component is explicitly
 requested.  For example, the header for allow rules will always be printed, even if there are no
 differences, if the `--allow` option is specified.  If all differences are requested, only headers
 for components that have differences will be printed.
