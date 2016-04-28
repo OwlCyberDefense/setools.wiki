@@ -36,13 +36,12 @@ However, the optional arguments are chosen over specifying a policy. e.g.
 * `seinfo --permissive -x sepolicy` means get all permissive types from the `sepolicy` policy file and print additional info on them.
 
 ### sesearch
-Most `sesearch` behavior is the same.  However, the `-C` option was removed as the expressions
-for conditional rules will always be printed.  Additionally, the `-d` (directly match
-attributes instead of their contents) option was split into individual options for source
-(`-ds`) and target (`-dt`) so the behavior can be better controlled.  Similarly, the
-`-r` regular expression matching option was split into options for each field (except
-rule type) `-rs`, `-rt`, `-rc`, `-rd`, `-rb`, for regex matching on the source, target,
-object class, default, and Boolean.
+Most `sesearch` behavior is the same.  
+* The `-A` option will now search for `allowxperm` rules, in addition to `allow` rules.
+* The `-C` option was removed as the expressions for conditional rules will always be printed.
+* The `-d` (directly match attributes instead of their contents) option was split into individual options for source (`-ds`) and target (`-dt`) so the behavior can be better controlled.
+* The `-r` regular expression matching option was split into options for each field (except rule type) `-rs`, `-rt`, `-rc`, `-rd`, `-rb`, for regex matching on the source, target, object class, default, and Boolean.
+
 
 ### sediff
 Because of the simplified policy handling, the `;` is not needed on the command line.
@@ -56,7 +55,8 @@ SETools 4:
 $ sediff old-policy.30 new-policy.30
 ```
 
-Additionally, the `-q` option has been removed.  Now `sediff` will now always behave like the
+* The `-A` option will now diff `allowxperm` rules, in addition to `allow` rules.
+* The `-q` option has been removed.  Now `sediff` will now always behave like the
 old `-q` flag, only printing headers if there is a difference or if the component is explicitly
 requested.  For example, the header for allow rules will always be printed, even if there are no
 differences, if the `--allow` option is specified.  If all differences are requested, only headers
