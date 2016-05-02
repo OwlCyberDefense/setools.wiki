@@ -66,7 +66,7 @@ for components that have differences will be printed.
 `apol` was completely redesigned with the Qt graphics toolkit.  The changes from SETools 3 are too
 numerous to list here.  The highlights are:
 * The organization is simplified into a single top-level tab bar, with single menu of analysis options to choose.
-* Multiple analysis tabs can be opened
+* Different types of analysis tabs can be opened side by side.
 * Analysis tabs can be renamed to make working on a large analysis easier.
 * In each analysis tab:
   * Where relevant, there is a table-based view of the analysis results, with sorting
