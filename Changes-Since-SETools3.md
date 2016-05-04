@@ -72,3 +72,6 @@ numerous to list here.  The highlights are:
   * Where relevant, there is a table-based view of the analysis results, with sorting.
   * The criteria can be hidden by unchecking a checkbox.
   * There is a notes field for taking notes on results.
+
+## Testing Differences
+The SETools source code tree now provides automated tests for verifying correctness of the library functions.  Additionally, during development, the [TravisCI continuous integration service](https://travis-ci.org/TresysTechnology/setools) is used so tests are checked each time code is pushed to the repository. The 4.0.0 release has a 95% test coverage.
