@@ -1,4 +1,4 @@
-# What's Changed Since SETools 3
+# What's Changed Since SETools v3
 SETools 4 is a rewrite of SETools in Python.  The most-used tools have been reimplemented:
 * seinfo
 * sesearch
@@ -63,7 +63,7 @@ differences, if the `--allow` option is specified.  If all differences are reque
 for components that have differences will be printed.
 
 ## Graphical Differences
-`apol` was completely redesigned with the Qt graphics toolkit.  The changes from SETools 3 are too
+`apol` was completely redesigned with the Qt graphics toolkit.  The changes from SETools v3 are too
 numerous to list here.  The highlights are:
 * The organization is simplified into a single top-level tab bar, with single menu of analysis options to choose.
 * Different types of analysis tabs can be opened side by side.
@@ -74,4 +74,4 @@ numerous to list here.  The highlights are:
   * There is a notes field for taking notes on results.
 
 ## Testing Differences
-The SETools source code tree now provides automated tests for verifying correctness of the library functions.  Additionally, during development, the [TravisCI continuous integration service](https://travis-ci.org/TresysTechnology/setools) is used so tests are checked each time code is pushed to the repository. The 4.0.0 release has a 95% test coverage.
+The SETools source code tree now provides automated tests for verifying correctness of the library functions.  Additionally, during development, the [TravisCI continuous integration service](https://travis-ci.org/TresysTechnology/setools) is used so tests are checked each time code is pushed to the repository. The 4.0.0 release has 95% test coverage.
