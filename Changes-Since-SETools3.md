@@ -69,6 +69,6 @@ numerous to list here.  The highlights are:
 * Different types of analysis tabs can be opened side by side.
 * Analysis tabs can be renamed to make working on a large analysis easier.
 * In each analysis tab:
-  * Where relevant, there is a table-based view of the analysis results, with sorting
-  * The criteria can be hidden by deleting a single checkbox
-  * There is a notes field for taking notes on results
+  * Where relevant, there is a table-based view of the analysis results, with sorting.
+  * The criteria can be hidden by unchecking a checkbox.
+  * There is a notes field for taking notes on results.
