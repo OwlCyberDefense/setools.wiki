@@ -1,3 +1,5 @@
+**SETools now requires libsepol 2.5, which is not available on Ubuntu 15. The following instructions are no longer complete.**
+
 This doc describes how to install setools 4 on ubuntu 15.10 with python2.7.
 
 # install ubuntu/python packages
