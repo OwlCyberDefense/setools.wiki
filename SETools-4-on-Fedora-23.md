@@ -1,3 +1,5 @@
+**SETools now requires libsepol 2.5, which is not available on Fedora 23. The following instructions are no longer complete.**
+
 To use SETools4 locally on Fedora 23, you'll need to install the following packages:
 * bison
 * flex
