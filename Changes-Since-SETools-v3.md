@@ -1,5 +1,5 @@
 # What's Changed Since SETools v3
-SETools 4 is a rewrite of SETools in Python.  The most-used tools have been reimplemented:
+SETools v4 is a rewrite of SETools in Python.  The most-used tools have been reimplemented:
 * seinfo
 * sesearch
 * sediff
