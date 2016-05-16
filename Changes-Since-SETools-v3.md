@@ -1,9 +1,9 @@
 # What's Changed Since SETools v3
 SETools v4 is a rewrite of SETools in Python.  The most-used tools have been reimplemented:
-* seinfo
-* sesearch
-* sediff
-* apol
+* [seinfo](#seinfo)
+* [sesearch](#sesearch)
+* [sediff](#sediff)
+* [apol](#graphical-differences)
 
 Additionally, two new tools were added:
 * seinfoflow (a command-line information flow analysis)
