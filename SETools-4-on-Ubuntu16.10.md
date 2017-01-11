@@ -5,11 +5,11 @@ This doc describes how to install setools 4 on ubuntu 16.10 with python2.7
 
 # 1、install ubuntu/python packages
 ````````````
-$sudo apt install gcc bison flex swig mock libbz2-dev 
-$sudo apt install libsepol1 libsepol1-dev gcc sepol-utils
-$sudo apt install libselinux1 libselinux1-dev python-selinux selinux-utils python-dev
-$sudo apt install python-enum34 python-pyqt5 python-setools python-pip python-mock python-tox
-$pip install networkx 
+$ sudo apt install gcc bison flex swig mock libbz2-dev 
+$ sudo apt install libsepol1 libsepol1-dev gcc sepol-utils
+$ sudo apt install libselinux1 libselinux1-dev python-selinux selinux-utils python-dev
+$ sudo apt install python-enum34 python-pyqt5 python-setools python-pip python-mock python-tox
+$ sudo pip install networkx 
 ````````````
 
 # 2、Modify setup.py
