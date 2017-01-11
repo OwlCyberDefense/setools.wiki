@@ -54,7 +54,7 @@ $ python setup.py install
 
 ````````````
 
-# # # Thanks
+#  Thanks
 >  Thanks for `iamantony` 
 
 
