@@ -55,7 +55,7 @@ $ python setup.py install
 ````````````
 
 #  Thanks
->  Thanks for `iamantony` 
+>  Thank  `iamantony` very much.
 
 
 You can see here(https://github.com/TresysTechnology/setools/issues/162).
