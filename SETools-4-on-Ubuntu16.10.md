@@ -49,8 +49,8 @@ And add `-Wno-sign-compare` to the `extra_compile_args`
 ````````````
 # 3、build and install
 ````````````
-$ python setup.py build
-$ python setup.py install
+# python setup.py build
+# python setup.py install
 
 ````````````
 
