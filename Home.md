@@ -1,4 +1,6 @@
-# SETools v4 - Policy Analysis Tools for SELinux
+# **SETools has moved to SELinuxProject: https://github.com/SELinuxProject/setools**
+
+## SETools v4 - Policy Analysis Tools for SELinux
 
 SETools consists of a number of SELinux policy analysis tools, both graphical and command line.
 
